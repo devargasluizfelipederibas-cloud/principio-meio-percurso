@@ -19,61 +19,17 @@
             color: #f0f0f8;
             line-height: 1.8;
         }
+
+        /* ===== CAPA EM TELA CHEIA ===== */
         .capa-secao {
+            width: 100%;
             height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
             background: url('IMG_20261215_113824.png') no-repeat center center;
             background-size: cover;
-            position: relative;
-            overflow: hidden;
-            text-align: center;
-            padding: 40px;
+            background-position: center;
         }
-        .capa-secao::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.25);
-            z-index: 1;
-        }
-        .capa-secao > * {
-            position: relative;
-            z-index: 2;
-        }
-        .subtitulo-topo {
-            font-size: 20px;
-            color: #ffffff;
-            letter-spacing: 5px;
-            margin-bottom: 28px;
-            text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
-        }
-        h1 {
-            font-size: 54px;
-            font-weight: normal;
-            line-height: 1.25;
-            margin-bottom: 35px;
-            color: #ffffff;
-            text-shadow: 0 0 15px rgba(0, 0, 0, 0.9);
-        }
-        .linha {
-            width: 170px;
-            height: 1px;
-            background-color: #ffffff;
-            margin: 0 auto 42px;
-            box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
-        }
-        .subtitulo {
-            font-size: 24px;
-            color: #ffffff;
-            font-weight: lighter;
-            text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
-        }
+
+        /* ===== CONTEÚDO COMEÇA ABAIXO DA CAPA ===== */
         .conteudo {
             max-width: 800px;
             margin: 0 auto;
@@ -135,38 +91,17 @@
         .botao:hover {
             background-color: #d4b8ff;
         }
-        .inicio {
-            position: absolute;
-            bottom: 40px;
-            left: 50%;
-            transform: translateX(-50%);
-            z-index: 3;
-        }
-        .inicio a {
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 18px;
-            text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
-        }
     </style>
 </head>
 <body>
 
-<!-- CAPA -->
-<div class="capa-secao" id="inicio">
-    <div class="subtitulo-topo">COMPILADO ESPÍRITA</div>
-    <h1>Princípio,<br>Meio e Percurso</h1>
-    <div class="linha"></div>
-    <div class="subtitulo">Uma visão sistematizada de Luiz Felipe de Vargas Ribas</div>
-    <div class="inicio">
-        <a href="#capitulo2">↓ Começar a leitura</a>
-    </div>
-</div>
+<!-- CAPA — SOZINHA, SEM TEXTO POR CIMA -->
+<div class="capa-secao"></div>
 
-<!-- CONTEÚDO -->
+<!-- CONTEÚDO — COMEÇA ABAIXO DA CAPA -->
 <div class="conteudo">
 
-    <h2 id="capitulo1">CAPÍTULO 1 — O PRINCÍPIO: A Origem de Tudo</h2>
+    <h2>CAPÍTULO 1 — O PRINCÍPIO: A Origem de Tudo</h2>
 
     <h3>1.1 — Deus: A Inteligência Suprema</h3>
     <p>Deus é a causa primária de tudo o que existe. Eterno, imutável, infinitamente justo e bom, Ele é a fonte de toda a criação. Nada existe fora d'Ele, e todas as leis que regem o universo emanam da Sua sabedoria.</p>
@@ -195,7 +130,7 @@
         <strong>Fonte de comparação:</strong> A evolução não é uma corrida onde só o primeiro ganha. É uma caminhada. Cada um anda no seu ritmo, e todos chegarão, mais cedo ou mais tarde.
     </div>
 
-    <h2 id="capitulo2">CAPÍTULO 2 — O MEIO: Os Mecanismos da Jornada</h2>
+    <h2>CAPÍTULO 2 — O MEIO: Os Mecanismos da Jornada</h2>
 
     <h3>2.1 — A Reencarnação: A principal ferramenta de evolução</h3>
     <p>A reencarnação é o retorno do espírito à vida corporal. Não é uma punição, mas sim uma oportunidade para aprender, reparar erros do passado e desenvolver virtudes que ainda não possui.</p>
@@ -233,7 +168,7 @@
         <strong>Fonte de comparação:</strong> Quando você tira a roupa, você continua sendo a mesma pessoa. O corpo é apenas uma "roupa" temporária do espírito.
     </div>
 
-    <h2 id="capitulo3">CAPÍTULO 3 — O PERCURSO: A Caminhada Evolutiva</h2>
+    <h2>CAPÍTULO 3 — O PERCURSO: A Caminhada Evolutiva</h2>
 
     <h3>3.1 — A ordem da evolução: primeiro o intelectual, depois o moral</h3>
     <p>A evolução acontece em duas etapas. Primeiro aprendemos a distinguir o bem do mal — esse é o progresso intelectual. Depois, o desafio maior é colocar esse conhecimento em prática, transformando o nosso interior — esse é o progresso moral.</p>
@@ -274,7 +209,7 @@
 </div>
 
 <div class="navegacao">
-    <a href="#inicio" class="botao">↑ Voltar ao Topo</a>
+    <a href="#" class="botao">↑ Voltar ao Topo</a>
 </div>
 
 </body>
