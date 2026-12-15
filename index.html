@@ -25,32 +25,33 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            background: radial-gradient(circle at center, #1a1435, #070412);
+            background: url('IMG_20261215_113824.png') no-repeat center center;
+            background-size: cover;
             position: relative;
             overflow: hidden;
             text-align: center;
             padding: 40px;
         }
-        .flash {
+        .capa-secao::before {
+            content: '';
             position: absolute;
-            width: 300px;
-            height: 300px;
-            background: radial-gradient(circle, rgba(120, 80, 220, 0.25), transparent 70%);
-            animation: piscar 4s infinite;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.25);
+            z-index: 1;
         }
-        .flash:nth-child(1) { top: 10%; left: 8%; animation-delay: 0s; }
-        .flash:nth-child(2) { bottom: 15%; right: 10%; animation-delay: 1.3s; }
-        .flash:nth-child(3) { top: 60%; left: 75%; animation-delay: 2.6s; }
-        @keyframes piscar {
-            0%, 100% { opacity: 0; }
-            50% { opacity: 1; }
+        .capa-secao > * {
+            position: relative;
+            z-index: 2;
         }
         .subtitulo-topo {
             font-size: 20px;
-            color: #e6d8ff;
+            color: #ffffff;
             letter-spacing: 5px;
             margin-bottom: 28px;
-            text-shadow: 0 0 8px #b898ff;
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
         }
         h1 {
             font-size: 54px;
@@ -58,19 +59,20 @@
             line-height: 1.25;
             margin-bottom: 35px;
             color: #ffffff;
-            text-shadow: 0 0 12px #d4b8ff, 0 0 22px #9872dd;
+            text-shadow: 0 0 15px rgba(0, 0, 0, 0.9);
         }
         .linha {
             width: 170px;
             height: 1px;
-            background-color: #d4b8ff;
+            background-color: #ffffff;
             margin: 0 auto 42px;
-            box-shadow: 0 0 6px #b898ff;
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
         }
         .subtitulo {
             font-size: 24px;
-            color: #e2d9f5;
+            color: #ffffff;
             font-weight: lighter;
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
         }
         .conteudo {
             max-width: 800px;
@@ -135,14 +137,16 @@
         }
         .inicio {
             position: absolute;
-            bottom: 30px;
+            bottom: 40px;
             left: 50%;
             transform: translateX(-50%);
+            z-index: 3;
         }
         .inicio a {
-            color: #b898ff;
+            color: #ffffff;
             text-decoration: none;
             font-size: 18px;
+            text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
         }
     </style>
 </head>
@@ -150,15 +154,12 @@
 
 <!-- CAPA -->
 <div class="capa-secao" id="inicio">
-    <div class="flash"></div>
-    <div class="flash"></div>
-    <div class="flash"></div>
     <div class="subtitulo-topo">COMPILADO ESPÍRITA</div>
     <h1>Princípio,<br>Meio e Percurso</h1>
     <div class="linha"></div>
     <div class="subtitulo">Uma visão sistematizada de Luiz Felipe de Vargas Ribas</div>
     <div class="inicio">
-        <a href="#capitulo1">↓ Começar a leitura</a>
+        <a href="#capitulo2">↓ Começar a leitura</a>
     </div>
 </div>
 
@@ -277,5 +278,4 @@
 </div>
 
 </body>
-        </html>
-        
+</html>
