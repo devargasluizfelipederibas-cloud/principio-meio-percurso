@@ -1,3 +1,5 @@
+
+  
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -23,7 +25,7 @@
         .capa-secao img {
             width: 100%;
             height: auto;
-            object-fit: contain;
+            display: block;
         }
         .conteudo {
             max-width: 800px;
@@ -177,7 +179,7 @@
     <button class="acordeao-botao">1.4 — A Matéria</button>
     <div class="acordeao-conteudo">
         <p>A matéria não é má nem boa por si mesma — é o instrumento no qual o espírito exerce sua prova, seu aprendizado e sua evolução. Sem a matéria, o espírito não teria o ambiente necessário para crescer e se transformar.</p>
-        <p class="reflexao">Reflexão: O corpo é a roupa temporária. O espírito é quem realmente é.</p>
+        <p class="reflexao">Reflexão: O corpo é a morada temporária. O espírito é quem realmente é.</p>
     </div>
 
     <button class="acordeao-botao">1.5 — A Diferença entre o Criador e a Criação</button>
@@ -281,4 +283,19 @@
 
     <button class="acordeao-botao">3.5 — As Provas da Vida</button>
     <div class="acordeao-conteudo">
-        <p>Cada pessoa recebe as provas de que necessita. Uma dificuldade não é maior do que a força que temos para superá-la. Deus conhece a medida exata de cada coração. O que parece pesado hoje será nossa maior
+        <p>Cada pessoa recebe as provas de que necessita. Uma dificuldade não é maior do que a força que temos para superá-la. Deus conhece a medida exata de cada coração. O que parece pesado hoje será nossa maior vitória amanhã.</p>
+        <p class="reflexao">Reflexão: Não há provação maior do que a força que recebemos para suportá-la.</p>
+    </div>
+
+</div>
+
+<script>
+const botoes = document.querySelectorAll('.acordeao-botao');
+botoes.forEach(botao => {
+    botao.addEventListener('click', function() {
+        this.classList.toggle('ativo');
+        const conteudo = this.nextElementSibling;
+        if (conteudo.style.maxHeight) {
+            conteudo.style.maxHeight = null;
+        } else {
+            conteudo.style.maxHeight =
