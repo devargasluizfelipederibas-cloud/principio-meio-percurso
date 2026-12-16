@@ -9,286 +9,276 @@
         html {scroll-behavior: smooth;}
         body {
             font-family: Georgia, serif;
-            background-color: #0b0b18;
-            color: #f0f0f8;
+            background-color: #121230;
+            color: #e0e0ff;
             line-height: 1.8;
         }
         .capa-secao {
             width: 100%;
-            height: 100vh;
-            background: linear-gradient(rgba(15,10,30,0.9), rgba(30,20,60,0.7));
-            display:flex;
-            align-items:center;
-            justify-content:center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
-        .capa-secao h1 {
-            color:#ffffff;
-            font-size:42px;
-            text-align:center;
-            padding:20px;
+        .capa-secao img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
         }
         .conteudo {
             max-width: 800px;
             margin: 0 auto;
-            padding: 60px 30px;
+            padding: 20px;
         }
         .area-download {
             text-align: center;
-            padding: 40px 20px;
+            padding: 30px 20px;
             margin: 40px 0;
-            background: linear-gradient(135deg, rgba(60, 40, 110, 0.5), rgba(90, 60, 140, 0.3));
-            border-radius: 16px;
+            background-color: #1e1e42;
+            border-radius: 6px;
         }
-        .botao {
+        .botao-download {
             display: inline-block;
-            background: linear-gradient(135deg, #7b2ffd, #9d4edd);
+            background-color: #5544cc;
             color: white;
-            padding: 14px 32px;
-            font-size: 18px;
-            border-radius: 8px;
+            padding: 10px 25px;
+            font-size: 16px;
+            border-radius: 4px;
             text-decoration: none;
-            font-weight: bold;
-            margin-top: 15px;
+            margin-top: 10px;
         }
-        .introducao {
-            margin: 40px 0 60px 0;
-            padding: 30px;
-            background: rgba(30, 25, 60, 0.4);
-            border-radius: 12px;
-            border-left: 3px solid #9d4edd;
+        .apresentacao {
+            padding: 20px;
+            margin-bottom: 40px;
+            border-left: 2px solid #6b5bcf;
         }
-        .introducao h2 {
-            color: #d4b8ff;
-            margin: 0 0 20px 0;
-            font-size: 24px;
-        }
-        .introducao p {
-            font-size: 17px;
-            color: #e0e0f0;
-            text-align: justify;
+        .apresentacao h2 {
+            color: #b0a0ff;
+            font-size: 20px;
             margin-bottom: 15px;
         }
-        h1 {
-            color: #d4b8ff;
-            margin: 60px 0 30px 0;
-            font-size: 28px;
-            text-align: center;
+        .apresentacao p {
+            font-size: 16px;
+            color: #d0d0ff;
+            margin-bottom: 12px;
+            text-align: justify;
         }
-        h2 {
-            color: #d4b8ff;
-            margin: 50px 0 20px 0;
-            font-size: 26px;
-            border-bottom: 1px solid #31245a;
-            padding-bottom: 10px;
+        h2.capitulo-titulo {
+            color: #b0a0ff;
+            font-size: 22px;
+            margin: 40px 0 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #444488;
+        }
+        .bloco-capitulo {
+            background-color: #1e1e42;
+            padding: 0;
+            margin: 25px 0;
+            text-align: center;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .bloco-capitulo img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .bloco-capitulo .texto-capitulo {
+            padding: 20px;
+        }
+        .bloco-capitulo h2 {
+            color: #e0e0ff;
+            font-size: 22px;
+            margin-bottom: 5px;
+        }
+        .bloco-capitulo h3 {
+            color: #c0c0ff;
+            font-size: 16px;
+            font-weight: normal;
         }
         .acordeao-botao {
             width: 100%;
-            background-color: #1a1a2e;
-            color: #b898ff;
+            background-color: #2a2a60;
+            color: #d0d0ff;
             cursor: pointer;
-            padding: 14px 18px;
+            padding: 8px 12px;
             text-align: left;
             border: none;
             outline: none;
-            font-size: 17px;
-            margin-top: 8px;
-            border-radius: 6px;
-            font-weight: bold;
+            font-size: 15px;
+            margin-top: 5px;
+            border-radius: 4px;
             transition: background-color 0.2s;
         }
         .acordeao-botao.ativo, .acordeao-botao:hover {
-            background-color: #2a2a4e;
+            background-color: #454590;
         }
         .acordeao-conteudo {
-            padding: 0 18px;
+            padding: 0 12px;
             max-height: 0;
             overflow: hidden;
-            transition: max-height 0.4s ease-out;
-            background-color: #111122;
-            border-radius: 0 0 6px 6px;
+            transition: max-height 0.3s ease-out;
+            background-color: #181838;
+            border-radius: 0 0 4px 4px;
         }
         .acordeao-conteudo p {
-            padding: 15px 0;
-        }
-        p {
-            margin: 15px 0;
-            font-size: 17px;
-        }
-        .fonte {
-            background-color: rgba(40, 30, 70, 0.45);
-            padding: 15px;
-            border-radius: 6px;
-            margin: 12px 0 25px;
+            padding: 10px 0;
             font-size: 15px;
+            color: #d0d0ff;
         }
-        .imagem-capitulo {
-            width: 100%;
-            height: 200px;
-            background: linear-gradient(rgba(20,15,45,0.75), rgba(40,30,80,0.45));
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            border-radius: 12px;
-            margin: 40px 0;
-        }
-        .imagem-capitulo h2 {
-            color: #e6d8ff;
-            font-size: 28px;
-            margin: 0 0 8px;
-            border: none;
-        }
-        .imagem-capitulo h3 {
-            color: #d4b8ff;
-            font-size: 20px;
-            margin: 0;
-            font-weight: normal;
+        .reflexao {
+            font-style: italic;
+            color: #b0b0f0;
+            margin-top: 5px;
         }
     </style>
 </head>
 <body>
 
 <section class="capa-secao">
-    <h1>Princípio, Meio e Percurso</h1>
+    <img src="IMG_20261215_113824.png" alt="Princípio, Meio e Percurso">
 </section>
 
 <div class="conteudo">
+
     <div class="area-download">
         <h3>Baixar o livro em PDF</h3>
         <p>Clique no botão abaixo para fazer o download completo:</p>
-        <a href="Principio.pdf" target="_blank" class="botao">⬇️ Download PDF</a>
+        <a href="Principio.pdf" download class="botao-download">⬇️ Download PDF</a>
     </div>
 
-    <h1>COMPILADO ESPÍRITA</h1>
-    <p style="text-align: center; color: #b0b0d0; font-style: italic; margin-bottom: 40px;">Uma visão sistematizada de Luiz Felipe de Vargas Ribas</p>
-
-    <div class="introducao">
+    <div class="apresentacao">
         <h2>Apresentação</h2>
         <p>Este trabalho reúne e sistematiza os fundamentos da doutrina espírita, organizando-os em uma sequência lógica que parte da origem de tudo, percorre a jornada da alma e aponta o destino a que todos nos dirigimos. Não se trata de uma obra original, mas de uma compilação estruturada com o propósito de facilitar o estudo, a reflexão e a compreensão dos princípios que servem de base para a vida e para a evolução de cada ser.</p>
         <p>Ao percorrer estas páginas, convidamos você a refletir sobre Deus, sobre a criação, sobre a lei natural, sobre a reencarnação, sobre a justiça e sobre a bondade que guia toda a existência. Que este seja um instrumento de estudo, de paz e de luz em sua caminhada.</p>
         <p>Tudo tem um início, um meio e uma continuidade. Ninguém surge pronto, e cada experiência, seja ela alegre ou dolorosa, traz consigo uma oportunidade de aprendizado. A reencarnação é a forma pela qual o espírito retorna à matéria para continuar a sua evolução, corrigir, aprender e avançar, sempre no seu próprio tempo.</p>
     </div>
 
-    <h2>CAPÍTULO 1 — O PRINCÍPIO</h2>
+    <h2 class="capitulo-titulo">CAPÍTULO 1 — O PRINCÍPIO</h2>
 
     <button class="acordeao-botao">1.1 — Deus: A Inteligência Suprema</button>
     <div class="acordeao-conteudo">
         <p>Deus é a causa primária de tudo o que existe. Eterno, imutável, infinitamente justo e bom. Ele é a fonte de toda a criação. Nada existe fora d'Ele, e todas as leis que regem o universo emanam da Sua sabedoria.</p>
-        <div class="fonte"><strong>Reflexão:</strong> Nada surge por acaso. Tudo tem uma origem, e essa origem é a Fonte Infinita.</div>
+        <p class="reflexao">Reflexão: Nada surge por acaso. Tudo tem uma origem, e essa origem é a Fonte Infinita.</p>
     </div>
 
     <button class="acordeao-botao">1.2 — A Criação dos Espíritos</button>
     <div class="acordeao-conteudo">
         <p>Os espíritos não nascem ao acaso — são a obra de Deus. Criados simples e ignorantes, sem virtudes, sem maldade, com apenas a possibilidade de evoluir.</p>
-        <div class="fonte"><strong>Reflexão:</strong> Ninguém começa já perfeito. Todos começam iguais. A diferença surge com o caminho percorrido.</div>
+        <p class="reflexao">Reflexão: Ninguém começa já perfeito. Todos começam iguais. A diferença surge com o caminho percorrido.</p>
     </div>
 
     <button class="acordeao-botao">1.3 — A Lei do Progresso</button>
     <div class="acordeao-conteudo">
         <p>O progresso é uma lei natural, imutável e universal. Tudo no universo caminha, em algum grau, para a evolução. Os mundos se transformam, as formas vivas se desenvolvem, e os espíritos, acima de tudo, seguem na sua longa caminhada. O importante não é correr, mas nunca parar.</p>
-        <div class="fonte"><strong>Reflexão:</strong> A caminhada não é uma corrida. Cada um chega no seu tempo. O importante é nunca parar.</div>
+        <p class="reflexao">Reflexão: A caminhada não é uma corrida. Cada um chega no seu tempo. O importante é nunca parar.</p>
     </div>
 
     <button class="acordeao-botao">1.4 — A Matéria</button>
     <div class="acordeao-conteudo">
         <p>A matéria não é má nem boa por si mesma — é o instrumento no qual o espírito exerce sua prova, seu aprendizado e sua evolução. Sem a matéria, o espírito não teria o ambiente necessário para crescer e se transformar.</p>
-        <div class="fonte"><strong>Reflexão:</strong> O corpo é a roupa temporária. O espírito é quem realmente é.</div>
+        <p class="reflexao">Reflexão: O corpo é a roupa temporária. O espírito é quem realmente é.</p>
     </div>
 
     <button class="acordeao-botao">1.5 — A Diferença entre o Criador e a Criação</button>
     <div class="acordeao-conteudo">
         <p>Existe uma distinção fundamental entre o Criador e toda a Sua criação. Deus é eterno, infinito, imutável. A criação é temporal, em evolução, em movimento. Deus não precisa de nada, mas tudo e todos precisam d'Ele.</p>
-        <div class="fonte"><strong>Reflexão:</strong> Nós estamos caminhando para a Luz, mas a Luz já existe desde sempre.</div>
+        <p class="reflexao">Reflexão: Nós estamos caminhando para a Luz, mas a Luz já existe desde sempre.</p>
     </div>
 
     <button class="acordeao-botao">1.6 — A Justiça Divina</button>
     <div class="acordeao-conteudo">
         <p>A justiça de Deus não é punitiva — é educativa. Cada consequência é uma oportunidade de compreensão e correção. Deus não pune, mas permite que cada um colha os frutos do que plantou, para que aprenda e cresça.</p>
-        <div class="fonte"><strong>Reflexão:</strong> A justiça não existe para nos castigar, mas para nos corrigir.</div>
+        <p class="reflexao">Reflexão: A justiça não existe para nos castigar, mas para nos corrigir.</p>
     </div>
 
     <button class="acordeao-botao">1.7 — A Bondade Infinita</button>
     <div class="acordeao-conteudo">
         <p>A maior prova da bondade de Deus não está em nos dar tudo pronto, mas em nos dar a eternidade para aprender, corrigir e evoluir. Ninguém é abandonado, ninguém é excluído, ninguém fica para trás.</p>
-        <div class="fonte"><strong>Reflexão:</strong> A maior prova da bondade divina é que sempre existe uma nova oportunidade.</div>
+        <p class="reflexao">Reflexão: A maior prova da bondade divina é que sempre existe uma nova oportunidade.</p>
     </div>
 
-    <div class="imagem-capitulo">
-        <h2>CAPÍTULO 2</h2>
-        <h3>O MEIO — A Caminhada</h3>
+    <div class="bloco-capitulo">
+        <img src="imagem-caminha.png" alt="O Caminho">
+        <div class="texto-capitulo">
+            <h2>CAPÍTULO 2</h2>
+            <h3>O MEIO — A Caminhada</h3>
+        </div>
     </div>
 
     <button class="acordeao-botao">2.1 — A Criação dos Espíritos</button>
     <div class="acordeao-conteudo">
         <p>Os espíritos são criados simples e ignorantes. A sabedoria e a virtude são conquistadas ao longo das existências. Cada um está em um ponto diferente da jornada, mas todos partem do mesmo princípio: a possibilidade de crescer.</p>
-        <div class="fonte"><strong>Reflexão:</strong> Ninguém começa já perfeito. Todos começam iguais. A diferença surge com o caminho percorrido.</div>
+        <p class="reflexao">Reflexão: Ninguém começa já perfeito. Todos começam iguais. A diferença surge com o caminho percorrido.</p>
     </div>
 
     <button class="acordeao-botao">2.2 — A Encarnação</button>
     <div class="acordeao-conteudo">
         <p>Encarnação é o momento em que o espírito se une a um corpo material para viver uma experiência concreta. É a oportunidade de aplicar, testar e desenvolver virtudes em um mundo de desafios e escolhas.</p>
-        <div class="fonte"><strong>Reflexão:</strong> A alma vem para a Terra para aprender, não por acaso, mas por escolha da sua própria evolução.</div>
+        <p class="reflexao">Reflexão: A alma vem para a Terra para aprender, não por acaso, mas por escolha da sua própria evolução.</p>
     </div>
 
     <button class="acordeao-botao">2.3 — A Desencarnação</button>
     <div class="acordeao-conteudo">
         <p>A desencarnação é o retorno do espírito ao mundo espiritual, quando ele deixa para trás o corpo físico. Não é o fim da vida, mas sim o encerramento de uma etapa. O espírito segue vivo, consciente e em crescimento.</p>
-        <div class="fonte"><strong>Reflexão:</strong> A morte não apaga nada. Tudo o que aprendemos fica guardado na alma.</div>
+        <p class="reflexao">Reflexão: A morte não apaga nada. Tudo o que aprendemos fica guardado na alma.</p>
     </div>
 
     <button class="acordeao-botao">2.4 — O Momento Espiritual</button>
     <div class="acordeao-conteudo">
-        <p>Entre uma encarnação e outra, o espírito permanece no plano espiritual. Nesse período, ele descansa, estuda, prepara sua próxima jornada e compreende melhor as lições que ainda precisa aprender.</p>
-        <div class="fonte"><strong>Reflexão:</strong> Nem sempre estamos aqui na Terra. Muitas vezes, estamos apenas nos preparando para voltar.</div>
+        <p>Entre uma encarnação e outra, o espírito permanece no plano espiritual. Nesse período, avalia sua jornada anterior, planeja a próxima etapa e prepara novas oportunidades de aprendizado.</p>
+        <p class="reflexao">Reflexão: O silêncio entre os passos também faz parte da caminhada.</p>
     </div>
 
     <button class="acordeao-botao">2.5 — A Reencarnação</button>
     <div class="acordeao-conteudo">
-        <p>A reencarnação é o retorno do espírito à vida material. Não é um castigo, mas uma oportunidade de continuar o que ainda não foi concluído. Cada vida é uma nova chance de corrigir, aprender e avançar.</p>
-        <div class="fonte"><strong>Reflexão:</strong> Voltamos não porque erramos, mas porque ainda não terminamos de aprender.</div>
+        <p>A reencarnação é o retorno voluntário do espírito à vida material, em um novo corpo, para corrigir erros, reparar faltas e continuar sua evolução. Não é uma punição, mas uma oportunidade de avançar.</p>
+        <p class="reflexao">Reflexão: A vida não termina quando a porta se fecha — ela recomeça em outra sala.</p>
     </div>
 
     <button class="acordeao-botao">2.6 — As Provas e as Expiações</button>
     <div class="acordeao-conteudo">
-        <p>As dificuldades da vida não são punições — são lições. Cada desafio traz consigo uma força nova, uma compreensão mais profunda sobre quem somos e o que precisamos aprender.</p>
-        <div class="fonte"><strong>Reflexão:</strong> A prova mais difícil é aquela que nos ensina mais sobre nós mesmos.</div>
+        <p>As dificuldades da vida não são castigos — são provas necessárias ao crescimento. Cada desafio é uma oportunidade de exercitar paciência, fé, bondade e resiliência.</p>
+        <p class="reflexao">Reflexão: O ouro é purificado no fogo. O espírito é lapidado nas dificuldades.</p>
     </div>
 
     <button class="acordeao-botao">2.7 — O Amor como Caminho</button>
     <div class="acordeao-conteudo">
-        <p>O amor é a força que guia toda a criação. Não é apenas um sentimento — é a lei fundamental da evolução. Através do amor, aprendemos a servir, a perdoar, a cuidar e a nos unir uns aos outros.</p>
-        <div class="fonte"><strong>Reflexão:</strong> No fim de tudo, o que fica é o amor. Ele é o caminho, a verdade e a vida.</div>
+        <p>O amor é a lei suprema do universo. Não é apenas um sentimento — é a força que aproxima, cura, transforma e eleva. Tudo o que fazemos por amor permanece. Tudo o que fazemos sem amor se desfaz com o tempo.</p>
+        <p class="reflexao">Reflexão: No fim da jornada, não perguntarão quantos passos demos — mas sim quanto amor colocamos em cada um deles.</p>
     </div>
 
-    <div class="imagem-capitulo">
-        <h2>CAPÍTULO 3</h2>
-        <h3>A ENCARNAÇÃO — A Chegada ao Mundo Material</h3>
+    <div class="bloco-capitulo">
+        <div class="texto-capitulo">
+            <h2>CAPÍTULO 3</h2>
+            <h3>A ENCARNAÇÃO — A Chegada ao Mundo Material</h3>
+        </div>
     </div>
 
     <button class="acordeao-botao">3.1 — A Preparação para a Encarnação</button>
     <div class="acordeao-conteudo">
-        <p>Antes de nascer, o espírito prepara a sua nova jornada. Escolhe as lições que precisa aprender, as pessoas com quem vai conviver e as experiências que vão ajudá-lo a evoluir. Nada acontece por acaso.</p>
-        <div class="fonte"><strong>Reflexão:</strong> A vida que recebemos não é um acidente, é uma oportunidade cuidadosamente preparada.</div>
+        <p>Antes de nascer, o espírito escolhe as circunstâncias que serão mais úteis à sua evolução: o ambiente, a família, os desafios. Nascemos no lugar e entre as pessoas com quem temos algo a aprender ou a ensinar.</p>
+        <p class="reflexao">Reflexão: Nossos pais, irmãos e amigos não são acaso — são almas que escolhemos caminhar juntos.</p>
     </div>
 
     <button class="acordeao-botao">3.2 — A União do Espírito ao Corpo</button>
     <div class="acordeao-conteudo">
-        <p>A encarnação é o momento em que o espírito se une ao corpo físico. O corpo é o instrumento, o espírito é quem realmente vive, pensa e sente. A união deles permite que a alma viva as provas da matéria.</p>
-        <div class="fonte"><strong>Reflexão:</strong> O corpo é a casa temporária, mas a alma é o morador eterno.</div>
+        <p>A ligação entre o espírito e o corpo se estabelece no momento da concepção e se fortalece gradualmente durante a gestação. O corpo é a morada temporária; o espírito é o habitante que dá vida e consciência.</p>
+        <p class="reflexao">Reflexão: O corpo é o templo. O espírito é quem o habita.</p>
     </div>
 
     <button class="acordeao-botao">3.3 — O Esquecimento Temporário</button>
     <div class="acordeao-conteudo">
-        <p>Ao encarnar, o espírito esquece temporariamente a sua origem espiritual. Esse esquecimento é necessário para que ele possa viver as lições da vida com liberdade de escolha, sem saber de antemão os resultados.</p>
-        <div class="fonte"><strong>Reflexão:</strong> O esquecimento não é para sempre, é um véu que aos poucos vai se abrindo.</div>
+        <p>Ao nascer, o espírito perde a lembrança de suas vidas passadas. Esse véu é necessário: sem ele, o peso do passado atrapalharia o aprendizado do presente. Mas a consciência guarda tudo — e quando desperta, reconhece o caminho.</p>
+        <p class="reflexao">Reflexão: Não lembrar não significa não saber. A alma guarda a sabedoria de todas as estações.</p>
     </div>
 
     <button class="acordeao-botao">3.4 — A Família e os Laços</button>
     <div class="acordeao-conteudo">
-        <p>Muitos laços familiares já existiam antes desta vida. Pais, filhos, irmãos e amigos muitas vezes já se conheciam em outras existências, trazendo consigo compromissos, afetos e lições a serem resolvidas juntos.</p>
-        <div class="fonte"><strong>Reflexão:</strong> A família não é só sangue, é reencontro de almas.</div>
+        <p>Os laços familiares muitas vezes vêm de longe. São encontros de almas que se reconhecem e se escolhem para crescer juntas, por várias gerações. A família é o primeiro espaço onde aprendemos a amar, a perdoar e a conviver.</p>
+        <p class="reflexao">Reflexão: A família não é só sangue — é laço espiritual. É a gente que a alma escolheu para crescer junto.</p>
     </div>
 
     <button class="acordeao-botao">3.5 — As Provas da Vida</button>
-    <div class="acordeao-conteudo
-        
+    <div class="acordeao-conteudo">
+        <p>Cada pessoa recebe as provas de que necessita. Uma dificuldade não é maior do que a força que temos para superá-la. Deus conhece a medida exata de cada coração. O que parece pesado hoje será nossa maior
