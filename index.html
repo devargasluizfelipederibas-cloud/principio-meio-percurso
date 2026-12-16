@@ -16,8 +16,14 @@
         .capa-secao {
             width: 100%;
             height: 100vh;
-            background: url("IMG_20261215_113824.png") no-repeat center center;
-            background-size: cover;
+            background: linear-gradient(rgba(15,10,30,0.9), rgba(30,20,60,0.7));
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+        .capa-secao h1 {
+            color:#ffffff;
+            font-size:42px;
         }
         .conteudo {
             max-width: 800px;
@@ -113,11 +119,10 @@
             margin: 12px 0 25px;
             font-size: 15px;
         }
-        .imagem-capitulo2 {
+        .imagem-capitulo {
             width: 100%;
             height: 200px;
-            background: linear-gradient(rgba(20,15,45,0.75), rgba(40,30,80,0.45)), url('imagem-caminhada.png') no-repeat center center;
-            background-size: cover;
+            background: linear-gradient(rgba(20,15,45,0.75), rgba(40,30,80,0.45));
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -125,13 +130,13 @@
             border-radius: 12px;
             margin: 40px 0;
         }
-        .imagem-capitulo2 h2 {
+        .imagem-capitulo h2 {
             color: #e6d8ff;
             font-size: 28px;
             margin: 0 0 8px;
             border: none;
         }
-        .imagem-capitulo2 h3 {
+        .imagem-capitulo h3 {
             color: #d4b8ff;
             font-size: 20px;
             margin: 0;
@@ -141,7 +146,9 @@
 </head>
 <body>
 
-<section class="capa-secao"></section>
+<section class="capa-secao">
+    <h1>Princípio, Meio e Percurso</h1>
+</section>
 
 <div class="conteudo">
     <div class="area-download">
@@ -204,7 +211,7 @@
         <div class="fonte"><strong>Reflexão:</strong> A maior prova da bondade divina é que sempre existe uma nova oportunidade.</div>
     </div>
 
-    <div class="imagem-capitulo2">
+    <div class="imagem-capitulo">
         <h2>CAPÍTULO 2</h2>
         <h3>O MEIO — A Caminhada</h3>
     </div>
@@ -251,22 +258,36 @@
         <div class="fonte"><strong>Reflexão:</strong> No fim de tudo, o que fica é o amor. Ele é o caminho, a verdade e a vida.</div>
     </div>
 
-</div>
+    <div class="imagem-capitulo">
+        <h2>CAPÍTULO 3</h2>
+        <h3>A ENCARNAÇÃO — A Chegada ao Mundo Material</h3>
+    </div>
 
-<script>
-const botoes = document.querySelectorAll('.acordeao-botao');
-botoes.forEach(botao => {
-    botao.addEventListener('click', function() {
-        this.classList.toggle('ativo');
-        const conteudo = this.nextElementSibling;
-        if (conteudo.style.maxHeight) {
-            conteudo.style.maxHeight = null;
-        } else {
-            conteudo.style.maxHeight = conteudo.scrollHeight + 'px';
-        }
-    });
-});
-</script>
+    <button class="acordeao-botao">3.1 — A Preparação para a Encarnação</button>
+    <div class="acordeao-conteudo">
+        <p>Antes de nascer, o espírito prepara a sua nova jornada. Escolhe as lições que precisa aprender, as pessoas com quem vai conviver e as experiências que vão ajudá-lo a evoluir. Nada acontece por acaso.</p>
+        <div class="fonte"><strong>Reflexão:</strong> A vida que recebemos não é um acidente, é uma oportunidade cuidadosamente preparada.</div>
+    </div>
 
-</body>
-</html>
+    <button class="acordeao-botao">3.2 — A União do Espírito ao Corpo</button>
+    <div class="acordeao-conteudo">
+        <p>A encarnação é o momento em que o espírito se une ao corpo físico. O corpo é o instrumento, o espírito é quem realmente vive, pensa e sente. A união deles permite que a alma viva as provas da matéria.</p>
+        <div class="fonte"><strong>Reflexão:</strong> O corpo é a casa temporária, mas a alma é o morador eterno.</div>
+    </div>
+
+    <button class="acordeao-botao">3.3 — O Esquecimento Temporário</button>
+    <div class="acordeao-conteudo">
+        <p>Ao encarnar, o espírito esquece temporariamente a sua origem espiritual. Esse esquecimento é necessário para que ele possa viver as lições da vida com liberdade de escolha, sem saber de antemão os resultados.</p>
+        <div class="fonte"><strong>Reflexão:</strong> O esquecimento não é para sempre, é um véu que aos poucos vai se abrindo.</div>
+    </div>
+
+    <button class="acordeao-botao">3.4 — A Família e os Laços</button>
+    <div class="acordeao-conteudo">
+        <p>Muitos laços familiares já existiam antes desta vida. Pais, filhos, irmãos e amigos muitas vezes já se conheciam em outras existências, trazendo consigo compromissos, afetos e lições a serem resolvidas juntos.</p>
+        <div class="fonte"><strong>Reflexão:</strong> A família não é só sangue, é reencontro de almas.</div>
+    </div>
+
+    <button class="acordeao-botao">3.5 — As Provas da Vida</button>
+    <div class="acordeao-conteudo">
+        <p>Cada pessoa traz consigo provas diferentes. Algumas são provas de paci
+            
